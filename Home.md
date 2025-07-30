@@ -1,4 +1,4 @@
-Welcome to the BGPS Wiki.  See [readme.txt](https://github.com/gildahl/Background-Game-Profile-Switcher/blob/main/Readme.txt) for an overview.
+Welcome to the BGPS Wiki.  See [readme.txt](https://docs.google.com/document/d/1QAFFHDfgf9PGtKSCfwBzPMA4Hdxbcm0SWCpS551zKGY/edit?usp=sharing) for an overview.
 
 ### Main User Documentation Files
 | Description  | Documentation |
